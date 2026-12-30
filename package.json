@@ -1,0 +1,17 @@
+{
+  "name": "ragyard",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "node setup.js add",
+    "sync": "node setup.js sync"
+  },
+  "dependencies": {
+    "@capacitor/android": "7.4.0",
+    "@capacitor/core": "7.4.0",
+    "three": "0.128.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "7.4.0"
+  }
+}
