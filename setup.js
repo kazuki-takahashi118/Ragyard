@@ -3,6 +3,10 @@ const fs = require('fs');
 const { execSync } = require('child_process');
 const run = command => execSync(command, { stdio: 'inherit' });
 
+if (!fs.existsSync('www/index.html') && fs.existsSync('www/ragyard-index (1).html')) {
+  fs.copyFileSync('www/ragyard-index (1).html', 'www/index.html');
+}
+
 if (!fs.existsSync('www/index.html')) {
   throw new Error('Missing www/index.html. Add the Ragyard game file before building.');
 }
