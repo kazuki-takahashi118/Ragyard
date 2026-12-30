@@ -22,3 +22,5 @@ The workflow installs the dependencies, bundles Three.js locally, prepares the C
 - Orientation: landscape
 - Framework: Capacitor 7
 - 3D library: Three.js 0.128.0
+- not support in android low end
+  
